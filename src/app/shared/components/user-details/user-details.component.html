@@ -1,0 +1,16 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h4>{{userInfo.name}}</h4>
+                    <h4>{{userInfo.role}}</h4>
+                </div>
+                <div class="card-footer">
+                    <button routerLink="edit" class="btn btn-outline-info mr-3">Edit</button>
+                    <button (click)="onRemove()" class="btn btn-outline-info">Remove</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
